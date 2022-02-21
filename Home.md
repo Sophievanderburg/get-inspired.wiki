@@ -3,7 +3,8 @@
 This SPA is an assignment for the Minor Webdesign and -development @University of Applied Science Amsterdam. I got 3 weeks (2 days each week) to design and build this SPA.
 
 ## Week 1
-"BREAKDOWN SCHETSEN"
+### Breakdown schets van het idee
+![Breakdown schets](https://user-images.githubusercontent.com/70577898/154949957-03b0637b-1529-45ca-81f4-0e85897b1218.png)
 
 ### Tasks I completed this week: <br>
 ✅  Pick a User story <br>
