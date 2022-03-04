@@ -13,7 +13,7 @@ This SPA is an assignment for the Minor Webdesign and -development @University o
 ✅  Some CSS styling <br>
 
 ## Week 2
-![Activity diagram - v1](https://user-images.githubusercontent.com/77843974/156734458-2cf8ba9f-d73d-4179-a9b3-e6f805ff7669.png)
+![Activity diagram - v1](https://user-images.githubusercontent.com/70577898/156737239-c2d4d2b9-9693-498c-a2fc-3d54a684b814.png)
 
 ### Tasks I completed this week: <br>
 ✅  Refactor some code <br>
