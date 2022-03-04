@@ -13,6 +13,13 @@ This SPA is an assignment for the Minor Webdesign and -development @University o
 ✅  Some CSS styling <br>
 
 ## Week 2
+![Activity diagram - v1](https://user-images.githubusercontent.com/77843974/156734458-2cf8ba9f-d73d-4179-a9b3-e6f805ff7669.png)
 
+### Tasks I completed this week: <br>
+✅  Refactor some code <br>
+✅  working with modules <br>
+✅  making a form (which is not working  yet tho) <br>
+✅  More CSS styling <br>
+✅  Made a first version of an activity diagram (see above) <br>
 
 ## Week 3
