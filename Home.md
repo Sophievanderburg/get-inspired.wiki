@@ -23,3 +23,6 @@ This SPA is an assignment for the Minor Webdesign and -development @University o
 ✅  Made a first version of an activity diagram (see above) <br>
 
 ## Week 3
+### Tasks I completed this week: <br>
+✅  UI stack (states) <br>
+✅  Routing <br>
