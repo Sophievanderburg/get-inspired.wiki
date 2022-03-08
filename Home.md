@@ -33,7 +33,12 @@ I was working with routing just to try it, because it is new for me. I wanted to
 <br>
 But the way I used hash was not working for my SPA. So i removed it... 
 
+### Activity Diagram v2
+<img width="1108" alt="Screenshot 2022-03-08 at 17 41 44" src="https://user-images.githubusercontent.com/70577898/157284017-bcf79744-98c7-466c-a568-0f52154dc1d5.png">
+
 
 ### Tasks I completed this week: <br>
 ✅  UI stack (states) <br>
 ✅  Routing <br>
+✅  Filter on author <br>
+✅  Filter on tag <br>
