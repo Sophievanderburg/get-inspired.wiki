@@ -23,6 +23,17 @@ This SPA is an assignment for the Minor Webdesign and -development @University o
 ✅  Made a first version of an activity diagram (see above) <br>
 
 ## Week 3
+
+### Working with hash
+I was working with routing just to try it, because it is new for me. I wanted to use the hash for my filter function. With the link you add '#filter' to the url. then the section with filter would move in. This is the code I used & it worked!  <br>
+<img width="370" alt="Screenshot 2022-03-08 at 12 06 33" src="https://user-images.githubusercontent.com/70577898/157226517-b54e27cc-d78e-4095-b3c3-9a3b135080bf.png"> 
+<img width="418" alt="Screenshot 2022-03-08 at 12 10 51" src="https://user-images.githubusercontent.com/70577898/157227185-e3be27fa-9dd4-43d3-8818-a6a4dda334a9.png">
+<img width="370" alt="Screenshot 2022-03-08 at 12 11 22" src="https://user-images.githubusercontent.com/70577898/157227275-53f390de-0970-4459-a70a-27136690e55a.png">
+
+<br>
+But the way I used hash was not working for my SPA. So i removed it... 
+
+
 ### Tasks I completed this week: <br>
 ✅  UI stack (states) <br>
 ✅  Routing <br>
