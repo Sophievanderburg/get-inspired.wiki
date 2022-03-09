@@ -39,6 +39,6 @@ But the way I used hash was not working for my SPA. So i removed it...
 
 ### Tasks I completed this week: <br>
 ✅  UI stack (states) <br>
-✅  Routing <br>
+✅  Worked on routing (did not use it in the final version) <br>
 ✅  Filter on author <br>
 ✅  Filter on tag <br>
